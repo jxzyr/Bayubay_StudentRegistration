@@ -1,0 +1,46 @@
+[
+  {
+    "FirstName": "Jay R",
+    "LastName": "Bayubay",
+    "MiddleInitial": "E.",
+    "Birthdate": "2007-09-14T12:19:18.12",
+    "Gender": "Male (M)",
+    "Address": "Isla Alegre, Basak San Nicolas, Cebu City, Cebu",
+    "Course": "Bachelor of Science in Information Technology (BSIT)",
+    "Year": 1,
+    "Image": "C:\\Users\\Jay-R\\Downloads\\4a993ee8-b4d1-40e2-9597-57ab17e631e7.jpg"
+  },
+  {
+    "FirstName": "Angel Luis",
+    "LastName": "Dinalo",
+    "MiddleInitial": "E",
+    "Birthdate": "2007-04-18T12:44:34.21",
+    "Gender": "Male (M)",
+    "Address": "Quiot Basak Pardo, Cebu City, Cebu",
+    "Course": "Bachelor of Science in Information Technology (BSIT)",
+    "Year": 1,
+    "Image": "C:\\Users\\Jay-R\\Downloads\\images.jpg"
+  },
+  {
+    "FirstName": "Steve",
+    "LastName": "Neri",
+    "MiddleInitial": "R",
+    "Birthdate": "2007-04-17T10:32:57.235",
+    "Gender": "Male (M)",
+    "Address": "Basak San Nicolas, Cebu City, Cebu",
+    "Course": "Bachelor of Science in Information Technology (BSIT)",
+    "Year": 1,
+    "Image": "C:\\Users\\Jay-R\\Downloads\\people.png"
+  },
+  {
+    "FirstName": "Josh",
+    "LastName": "Patotoya",
+    "MiddleInitial": "A",
+    "Birthdate": "2007-04-17T11:14:36.293",
+    "Gender": "Male (M)",
+    "Address": "Basak Pardo, Cebu City, Cebu",
+    "Course": "Bachelor of Science in Information Technology (BSIT)",
+    "Year": 1,
+    "Image": "C:\\Users\\Jay-R\\Downloads\\images.jpg"
+  }
+]
